@@ -1,0 +1,94 @@
+{
+    "helpdesk": 
+    {
+        "siapa yang mendapat layanan helpdesk ?" : "Persyaratan Diperuntukkan bagi pegawai PSSN, Dosen dan TARUNA",
+        "Fitur apa saja yang ada pada layanan Helpdesk?" : "Terdapat beberapa kategori layanan, yang sudah tersedia yaitu : Layanan antivirus, Master, Kapten, Besign, Lms, Form, Akun, Email, Koneksi Internet, Gratifikasi, laporan insiden, Zoom dan IP.",
+        "Dimana dapat mengakses layanan Helpdesk?" : "Helpdesk hanya bisa di akses di jaringan lokal",
+        "Bagaimana prosedur mengajukan pertanyaan pada aplikasi helpdesk?": "Akses tautan helpdesk-ti, lalu buat tiket, pilih tiket sesuai pengajuan, isi formulir pertanyaan, kirim tiket, tunggu tanggapan akan di kirim melalui email",
+        "Berapa lama waktu yang dibutuhkan untuk menerima jawaban setelah permintaan dikirim?": "Permintaan melalui ticket akan di Jawab dalam waktu 2-10 menit dan akan di kirim ke email pengaju. permintaan/aduan/pertanyaan akan di jawab hanya pada waktu jam kerja."
+    },
+    "video conference / zoom": 
+    {
+         "Bagaimana prosedur unit lain mengajukan permintaan pembuatan link Zoom kepada Unit TI?":"Unit lain bisa mengajukan permintaan link Zoom dengan mengirimkan permintaan melalui aplikasi helpdesk, Lalu buat ticket dan pilih layanan Zoom.",
+         "Berapa lama waktu yang dibutuhkan untuk menerima link Zoom setelah permintaan dikirim?":"Permintaan akan di proses dalam 5-10 menit kerja. Disarankan untuk mengajukan permintaan lebih awal sebelum tanggal rapat yang direncanakan dan permintaan link zoom hanya di layani pada waktu jam kerja",
+         "Kapan saya bisa meminta hasil rekaman Clouds.?":"Rekaman Clouds dapat diminta ke bagian Unit TI melalui link helpDesk setelah selesai Zoom atau maksimal 1 bulan dari tanggal Zoom pada waktu jam kerja.",
+         "Mengapa perlu reservasi Zoom?":"Karena keterbatasan lisensi (1 akun) dan kapasitas (300 peserta/akun)",
+         "Bagaimana jika permintaan link Zoom bersifat mendesak?":"Jika permintaan mendesak, pastikan untuk mencantumkan bahwa rapat tersebut bersifat urgensi dalam permintaan Anda, dan hubungi unit TI segera untuk memastikan permintaan diproses lebih cepat."
+    },
+    "Master":
+    {
+        "Dimana dapat mengakses Master?":"Aplikasi Master hanya bisa di akses di jaringan lokal",
+        "Mengapa perlu akun Master?":"Untuk mengakses layanan akademik dan kemahasiswaan serta mempermudah pengelolaan proses administrasi akademik pengasuhan di PoltekSSN",        
+        "Bagaimana cara mendapatkan akun Master?":"Untuk mendapatkan akun Master buat pengajuan Nota Dinas lalu kirim melalui email ke BAAK",
+        "Bagaimana jika lupa kata sandi dan akun Master?":"Silahkan hubungi tim Helpdesk TI di layanan link: helpdesk-ti",
+        "Bagaimana cara menggunakan Master?":"Dapat di akses <a href=\"https://drive.poltekssn.ac.id/s/s983b5skEsYzrma\" target=\"_blank\" class=\"fw-bold text-decoration-none\" style=\"color: var(--secondary-blue);\">Juknis Aplikasi Master</a>"
+    },
+    "Kapten":
+    {
+        "Dimana dapat mengakses Kapten?":"Aplikasi Kapten hanya bisa di akses di jaringan lokal",
+        "Mengapa perlu akun Kapten?":"Untuk mengakses layanan keuangan, penggajian, dan pengelolaan aset di PoltekSSN",        
+        "Bagaimana cara mendapatkan akun Kapten?":"Untuk mendapatkan akun Kapten buat pengajuan Nota Dinas lalu kirim melalui email ke Bagian Keuangan",
+        "Bagaimana jika lupa kata sandi / password  dan akun Kapten?":"Silahkan hubungi tim Helpdesk TI di layanan link: helpdesk-ti",
+        "Siapa yang berhak menggunakan tanda tangan elektronik?":"Pejabat yang memiliki kewenangan sesuai dengan SK"
+    },
+    "LMS":
+    {
+        "Dimana dapat mengakses LMS?":"Aplikasi LMS dapat di akses melalui tautan https://lms.poltekssn.ac.id",
+        "Mengapa perlu akun LMS?":"Untuk mengakses layanan pembelajaran daring di PoltekSSN",        
+        "Bagaimana cara mendapatkan akun LMS?":"Untuk mendapatkan akun Lms buat pengajuan Nota Dinas lalu kirim melalui email ke BAAK",
+        "Bagaimana jika lupa kata sandi / password  dan akun LMS?":"Silahkan gunakan fitur lupa password pada halaman login LMS atau hubungi tim Helpdesk TI di layanan link: helpdesk-ti",
+        "Bagaimana cara menggunakan LMS?":"Dapat di akses <a href=\"https://drive.poltekssn.ac.id/s/EYZpdKANGdQT8dS\" target=\"_blank\" class=\"fw-bold text-decoration-none\" style=\"color: var(--secondary-blue);\">Juknis Aplikasi LMS</a>"
+    },
+    "Cloud Storage":
+    {
+        "Dimana dapat mengakses Cloud Storage / drive ?":"Aplikasi Cloud Storage dapat di akses melalui tautan https://drive.poltekssn.ac.id",
+        "Mengapa perlu akun Cloud Storage?":"Untuk menyimpan dan berbagi file secara online di PoltekSSN",        
+        "Bagaimana cara mendapatkan akun Cloud Storage?":"Untuk mendapatkan akun Cloud Storage buat pengajuan Nota Dinas lalu kirim melalui email ke Bagian TI",
+        "Bagaimana jika lupa kata sandi / password  dan akun Cloud Storage?":"Silahkan hubungi tim Helpdesk TI di layanan link: helpdesk-ti"
+    },
+    "Email" :
+    {
+        "Bagaimana cara mendapatkan Email ?" :"Untuk mendapatkan akun email buat pengajuan Nota Dinas lalu kirim ke Unit TI.",
+        "Bagaimana jika lupa kata sandi dan akun Email?" : "Silahkan hubungi tim Helpdesk TI di layanan link: helpdesk-ti",
+        "Apakah Email Dinas boleh digunakan untuk keperluan pribadi?":"Tidak. Email Dinas hanya boleh digunakan untuk komunikasi resmi terkait pekerjaan dan kedinasan. Penggunaan untuk keperluan pribadi dapat melanggar kebijakan poltekssn",
+        "Bagaimana cara mengamankan Email Dinas dari serangan phishing atau hacking?":"Silahkan hubungi tim Helpdesk TI di layanan link: helpdesk-ti",
+        "Apa yang harus dilakukan jika kapasitas penyimpanan email penuh?":"Hapus email lama atau tidak penting.Arsipkan email yang masih diperlukan. Jika masih penuh, hubungi administrator untuk permintaan penambahan kapasitas jika memungkinkan.",
+        "Bagaimana cara menghubungi dukungan teknis jika mengalami masalah dengan Email Dinas?":"Silakan hubungi Unit TI atau Helpdesk, telepon, atau sistem tiket layanan yang tersedia."
+    }, 
+    "VPN" :
+    {
+        "Bagaimana cara mengatasi masalah koneksi VPN yang sering terputus?":"Periksa koneksi internet Anda untuk memastikan stabilitas. Pastikan username dan password VPN yang dimasukkan benar. Coba restart perangkat dan aplikasi VPN.Hubungi Unit TI jika masalah berlanjut.",
+        "Apakah semua pegawai dapat menggunakan VPN Dinas?":"Tidak. Hanya pegawai yang memiliki izin dari unit kerja yang dapat menggunakan VPN, terutama mereka yang memerlukan akses ke sistem internal dari luar jaringan kantor.",
+        "Apakah saya bisa menggunakan VPN Dinas di jaringan Wi-Fi publik?":"Ya, tetapi disarankan untuk tetap berhati-hati. VPN akan mengenkripsi data Anda, tetapi gunakan jaringan yang terpercaya dan hindari Wi-Fi publik yang tidak aman.",
+        "Bagaimana cara menghubungi dukungan teknis jika mengalami masalah dengan VPN Dinas?":"Silakan hubungi Unit TI atau Helpdesk PoltekSSN melalui email, telepon, atau sistem tiket layanan yang tersedia.",
+        "Bagaimana cara mendapatkan akses VPN Dinas?":"Untuk mendapatkan akun vpn buat pengajuan Nota Dinas lalu kirim ke Unit TI, panduan konfigurasi VPN dapat di akses di  <a href=\"https://drive.poltekssn.ac.id/s/JMYqTXbjZsaWR5C\" target=\"_blank\" class=\"fw-bold text-decoration-none\" style=\"color: var(--secondary-blue);\"> link berikut</a>"
+    },
+    "Anti Virus" :
+    {
+        "Bagaimana cara mendapatkan Antivirus PoltekSSN?" : "Hubungi Unit TI atau Helpdesk untuk mengajukan permohonan, Unit TI akan memberikan installer atau menginstalnya langsung di perangkat Anda. Panduan instalasi antivirus dapat di akses di link berikut <a href=\"https://drive.poltekssn.ac.id/s/XFYCFLXzM8TH4Kp\" target=\"_blank\" class=\"fw-bold text-decoration-none\" style=\"color: var(--secondary-blue);\"> Juknis Antivirus </a>  ",
+        "Apa yang harus dilakukan jika Antivirus PoltekSSN mendeteksi ancaman?":"Jangan membuka atau menjalankan file yang terdeteksi sebagai berbahaya.Ikuti instruksi antivirus untuk mengkarantina atau menghapus file berbahaya.Jika ragu, segera hubungi Unit TI untuk mendapatkan bantuan lebih lanjut",
+        "Apakah Antivirus PoltekSSN bisa digunakan di perangkat pribadi?":"perangkat pribadi yang digunakan untuk bekerja, tetapi harus mendapatkan izin dari Unit TI.",
+        "Apakah saya boleh menginstal antivirus lain selain Antivirus PoltekSSN?":"Tidak disarankan. Menggunakan lebih dari satu antivirus dalam satu perangkat dapat menyebabkan konflik sistem dan menurunkan performa komputer."
+    },
+    "Network":
+    {
+        "Siapa saja yang dapat menggunakan jaringan PoltekSSN?":"Hanya Pegawai, Taruna dan Tamu  yang memiliki izin resmi dari PoltekSSN yang dapat mengakses jaringan, baik melalui koneksi kabel (LAN), Wi-Fi, atau VPN.",
+        "Bagaimana cara mengakses jaringan Wi-Fi PoltekSSN?":"Untuk Tamu menggunakan SSID Public, Untuk Pegawai dan Taruna menggunakan SSID POLTEKSSN.AC.ID masukan username dan password SSO Poltekssn",
+        "Apakah ada batasan dalam penggunaan jaringan PoltekSSN?":"Tidak mengakses situs atau layanan yang tidak terkait dengan pekerjaan. Tidak mengunduh atau mengunggah file besar yang tidak berhubungan dengan tugas.Tidak menggunakan jaringan untuk aktivitas ilegal atau mencurigakan.",
+        "Bagaimana cara mengakses jaringan internal PoltekSSN dari luar kantor?":"Gunakan VPN (Virtual Private Network) yang disediakan oleh Unit Ti. Pegawai harus mengajukan permohonan akses ke Unit TI dan mengikuti panduan konfigurasi VPN.",
+        "Apa yang harus dilakukan jika jaringan Wi-Fi lambat atau tidak bisa diakses?":"Coba putuskan dan sambungkan kembali ke jaringan Wi-Fi.Pastikan perangkat berada dalam jangkauan sinyal yang baik.Jika masih bermasalah, hubungi Unit TI untuk pengecekan lebih lanjut."
+      
+    },
+        "Single Sign-On (SSO)" :
+    {
+        "Apa manfaat menggunakan SSO?":"Mempermudah akses ke berbagai aplikasi tanpa perlu mengingat banyak username dan password.Meningkatkan keamanan dengan autentikasi terpusat.Mengurangi risiko lupa password dan kebutuhan reset akun berulang kali.",
+        "Bagaimana cara mendapatkan akun SSO PoltekSSN?":"Akun SSO diberikan oleh Unit TI kepada pegawai yang memiliki akses ke sistem dan aplikasi PoltekSSN. Jika belum memiliki akun, silakan mengajukan permohonan ke Unit TI.",
+        "Bagaimana cara login menggunakan SSO?":"Buka halaman login aplikasi PoltekSSN. Pilih opsi \"Login dengan SSO\". Masukkan username dan password SSO yang diberikan. Jika diminta, selesaikan proses autentikasi tambahan seperti kode OTP atau verifikasi dua langkah (2FA).",
+        "Apa yang harus dilakukan jika lupa password SSO?":"Gunakan fitur \"Lupa Password\" di halaman login SSO. Masukkan email resmi PoltekSSN atau username untuk mendapatkan tautan reset password. Jika masih mengalami kendala, hubungi Unit TI untuk bantuan reset akun.",
+        "Apakah akun SSO bisa digunakan di semua aplikasi PoltekSSN?":"Belum terakomodir semuanya, SSO digunakan sementara untuk aplikasi utama seperti email staff dan taruna, drive, dan LMS. Namun, beberapa aplikasi mungkin masih memerlukan login terpisah.",
+        "Bagaimana jika akun SSO saya terkunci atau tidak bisa digunakan":"Pastikan Anda memasukkan username dan password dengan benar. Tunggu beberapa menit dan coba login kembali. Jika masih terkunci, hubungi Unit TI untuk reset akun atau pembukaan blokir.",
+        "Apakah saya bisa mengganti password SSO sendiri?":"Ya, SSO memungkinkan pengguna untuk mengubah password melalui pengaturan akun atau melalui portal SSO PoltekSSN.",
+        "Bagaimana cara menghubungi dukungan teknis jika mengalami masalah dengan SSO?":"Silakan hubungi Unit TI atau Helpdesk melalui email, telepon, atau sistem tiket layanan yang tersedia"
+    }
+    
+}
